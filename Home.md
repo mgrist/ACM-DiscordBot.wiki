@@ -3,4 +3,4 @@
 
 
 ### Iterations
-- [Iteration 1: Requirements](https://github.com/mgrist/CS4306-PrincipalLED/wiki/Iteration-1:-Requirements)
+- [Iteration 1: Requirements](https://github.com/mgrist/ACM-DiscordBot/wiki/Iteration-1)
