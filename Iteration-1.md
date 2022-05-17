@@ -1,1 +1,7 @@
 # Requirements
+Team Info:
+* Matthew Grist
+* Kolten Sinclair
+
+Feature List:
+* In the role channel, a user can use a specific reaction to the message and the bot will send a message to the user to give them a role.
