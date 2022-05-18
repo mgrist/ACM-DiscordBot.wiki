@@ -12,3 +12,7 @@ The goal of this discord bot is to automate the assignment of roles within our A
 * Provide a role menu for the user's position associated with the club, their pronouns, classification, education status, and interests.
 * If the user is an ACM member, they will react with the respective emoji and the bot will send the user a direct message. The user will then reply with their ACM number and if the user's ACM number is in the database, they are granted the role.
 
+### Architecture
+* JavaScript and more specifically Node.js is the language that is used to create the bot.
+* Discord.js was the library used to interact with the Discord application.
+
