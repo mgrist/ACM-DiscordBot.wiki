@@ -8,6 +8,6 @@ A config file is needed to run the bot without errors. This can be accomplished 
 	"generalChannel": "general channel id",
 	"adminList": ["adminID1", "adminID2", "adminID3"],
 	"prefix": "!"
-} ```
+} 
 
 
