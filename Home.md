@@ -4,6 +4,7 @@ The ACM Discord role bot has the same functionality as typical discord role bots
 
 ### Iterations
 - [Iteration 1: Requirements](https://github.com/mgrist/ACM-DiscordBot/wiki/Iteration-1:-Requirements)
+- [Iteration 2: Design](https://github.com/mgrist/ACM-DiscordBot/wiki/Iteration-2:-Design)
 
 ### Contributors
 Matthew Grist - [https://github.com/mgrist](https://github.com/mgrist)<br>
