@@ -9,6 +9,8 @@ A config file is needed to run the bot without errors. The config file is includ
 	"generalChannel": "<generalchannelid>",
 	"adminList": ["<adminID1>", "<adminID2>", "<adminID3>"],
 	"prefix": "!"
+        "dbusername": "<databaseusername>",
+	"dbpassword": "<databasepassword>" 
 }
 ```
 * **token:** The token field is where you put your bot access token, found [here](https://discord.com/developers/applications).<br>
@@ -16,3 +18,5 @@ A config file is needed to run the bot without errors. The config file is includ
 * **generalChannel:** The general channel field is the ID of the general chat text channel, this is needed when a user has their DM's closed and the bot needs to ping that user. <br>
 * **adminList:** The admin list field is an array that contains a list of all the server admin IDs. This is used when a user requests a custom role and the bot sends a role request for the admins to approve.<br>
 * **prefix:** The prefix field specifies the symbol used for commands. For example, if you wish to have commands be issued with an exclamation point in front, `!command`, the prefix will be "!". This can also be changed to "/".<br>
+* **dbusername:** The username that is used to access the MongoDB database.<br>
+* **dbpassword:** The password that is used to access the MongoDB database.<br>
